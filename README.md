@@ -167,7 +167,10 @@ targeting phones and tablets:
   markup and images) and MPRIS media players become Android notifications
   and media sessions.
 
-More: [docs/architecture.md](docs/architecture.md),
+For newcomers, start with
+[docs/beginner/](docs/beginner/README.md): four documents that walk through
+the principles, architecture, source flow and every module. Deeper docs:
+[docs/architecture.md](docs/architecture.md),
 [docs/bridge-protocol.md](docs/bridge-protocol.md),
 [docs/on-screen-buttons.md](docs/on-screen-buttons.md),
 [docs/per-app-settings.md](docs/per-app-settings.md) and
