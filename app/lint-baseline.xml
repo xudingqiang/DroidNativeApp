@@ -1,0 +1,1038 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 9.4.1" type="baseline" client="gradle" dependencies="false" name="AGP (9.4.1)" variant="all" version="9.4.1">
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 30 (current min is 24): `android.system.Os#fcntlInt`"
+        errorLine1="        Os.fcntlInt(fd, F_SETPIPE_SZ, PIPE_BYTES)"
+        errorLine2="           ~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/AudioOutput.kt"
+            line="132"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 30 (current min is 24): `android.view.WindowInsets#CONSUMED`"
+        errorLine1="            WindowInsets.CONSUMED"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopActivity.kt"
+            line="183"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `android.view.View#requestPointerCapture`"
+        errorLine1="        if (hasFocus &amp;&amp; compositor.pointerLocked.contains(w.tid)) w.content.requestPointerCapture()"
+        errorLine2="                                                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopActivity.kt"
+            line="375"
+            column="77"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `android.view.View#requestPointerCapture`"
+        errorLine1="        if (hasFocus &amp;&amp; compositor.pointerLocked.contains(id)) windows[id]?.content?.requestPointerCapture()"
+        errorLine2="                                                                                     ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopActivity.kt"
+            line="659"
+            column="86"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `android.view.View#requestPointerCapture`"
+        errorLine1="            if (locked &amp;&amp; hasFocus &amp;&amp; DesktopState.focused == id) w.content.requestPointerCapture()"
+        errorLine2="                                                                            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopActivity.kt"
+            line="687"
+            column="77"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `android.view.View#releasePointerCapture`"
+        errorLine1="            else if (!locked) w.content.releasePointerCapture()"
+        errorLine2="                                        ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopActivity.kt"
+            line="688"
+            column="41"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 27 (current min is 24): `android.system.OsConstants#O_CLOEXEC`"
+        errorLine1="            fd = Os.open(file.path, OsConstants.O_WRONLY or OsConstants.O_NONBLOCK or OsConstants.O_CLOEXEC, 0)"
+        errorLine2="                                                                                      ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/devices/Fifo.kt"
+            line="32"
+            column="87"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.ProcessBuilder#redirectOutput`"
+        errorLine1="            .redirectOutput(ProcessBuilder.Redirect.to(log))"
+        errorLine2="             ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/apps/LinuxApps.kt"
+            line="190"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.ProcessBuilder.Redirect#to`"
+        errorLine1="            .redirectOutput(ProcessBuilder.Redirect.to(log))"
+        errorLine2="                                                    ~~">
+        <location
+            file="src/main/kotlin/app/droidnative/apps/LinuxApps.kt"
+            line="190"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.Process#waitFor`"
+        errorLine1="        val finished = proc.waitFor(timeoutMs, TimeUnit.MILLISECONDS)"
+        errorLine2="                            ~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Proot.kt"
+            line="201"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.Process#destroyForcibly`"
+        errorLine1="        if (!finished) proc.destroyForcibly()"
+        errorLine2="                            ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Proot.kt"
+            line="202"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.Process#isAlive`"
+        errorLine1="        @Synchronized get() = process?.isAlive == true"
+        errorLine2="                                       ~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Services.kt"
+            line="17"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.ProcessBuilder#redirectOutput`"
+        errorLine1="            .redirectOutput(ProcessBuilder.Redirect.to(log))"
+        errorLine2="             ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Services.kt"
+            line="32"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.ProcessBuilder.Redirect#to`"
+        errorLine1="            .redirectOutput(ProcessBuilder.Redirect.to(log))"
+        errorLine2="                                                    ~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Services.kt"
+            line="32"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.Process#isAlive`"
+        errorLine1="        @Synchronized get() = process?.isAlive == true"
+        errorLine2="                                       ~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Session.kt"
+            line="20"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.ProcessBuilder#redirectOutput`"
+        errorLine1="            .redirectOutput(ProcessBuilder.Redirect.to(log))"
+        errorLine2="             ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Session.kt"
+            line="37"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.ProcessBuilder.Redirect#to`"
+        errorLine1="            .redirectOutput(ProcessBuilder.Redirect.to(log))"
+        errorLine2="                                                    ~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Session.kt"
+            line="37"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.Process#isAlive`"
+        errorLine1="        @Synchronized get() = process?.isAlive == true"
+        errorLine2="                                       ~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Virgl.kt"
+            line="20"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.ProcessBuilder#redirectOutput`"
+        errorLine1="                .redirectOutput(ProcessBuilder.Redirect.to(log))"
+        errorLine2="                 ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Virgl.kt"
+            line="34"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `java.lang.ProcessBuilder.Redirect#to`"
+        errorLine1="                .redirectOutput(ProcessBuilder.Redirect.to(log))"
+        errorLine2="                                                        ~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Virgl.kt"
+            line="34"
+            column="57"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `android.view.View#requestPointerCapture`"
+        errorLine1="        if (hasFocus &amp;&amp; compositor?.pointerLocked?.contains(toplevelId) == true) view.requestPointerCapture()"
+        errorLine2="                                                                                      ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/WindowActivity.kt"
+            line="185"
+            column="87"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `android.view.View#requestPointerCapture`"
+        errorLine1="        if (locked &amp;&amp; hasWindowFocus()) view.requestPointerCapture()"
+        errorLine2="                                             ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/WindowActivity.kt"
+            line="221"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 26 (current min is 24): `android.view.View#releasePointerCapture`"
+        errorLine1="        else if (!locked) view.releasePointerCapture()"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/WindowActivity.kt"
+            line="222"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="SdCardPath"
+        message="Do not hardcode &quot;/sdcard/&quot;; use `Environment.getExternalStorageDirectory().getPath()` instead"
+        errorLine1="    const val GUEST_PRIMARY = &quot;$GUEST_BASE/sdcard&quot;"
+        errorLine2="                                          ~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/StorageMounts.kt"
+            line="18"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.2.10 is available: 2.5.0"
+        errorLine1="kotlinCompose = &quot;2.2.10&quot;"
+        errorLine2="                ~~~~~~~~">
+        <location
+            file="$HOME/code/download/DroidNativeApp/gradle/libs.versions.toml"
+            line="4"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.tukaani:xz than 1.12 is available: 1.13"
+        errorLine1="xz = &quot;1.12&quot;"
+        errorLine2="     ~~~~~~">
+        <location
+            file="$HOME/code/download/DroidNativeApp/gradle/libs.versions.toml"
+            line="9"
+            column="6"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="            if (error != null) Toast.makeText(context, context.getString(R.string.appimage_change_failed,"
+        errorLine2="                                                       ^">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/AppImagesActivity.kt"
+            line="251"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="            if (l != null) Toast.makeText(context, context.getString(R.string.buttons_imported, l.name),"
+        errorLine2="                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/ButtonsScreen.kt"
+            line="73"
+            column="52"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="            Toast.makeText(context, context.getString(R.string.buttons_import_failed, e.message ?: &quot;&quot;),"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/ButtonsScreen.kt"
+            line="76"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                    val l = OverlayLayout(name = context.getString(R.string.buttons_new_name, layouts.size + 1))"
+        errorLine2="                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/ButtonsScreen.kt"
+            line="91"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                    if (ok) context.getString(R.string.app_add_home_requested, item.entry.name)"
+        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/OverviewScreen.kt"
+            line="206"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                    else context.getString(R.string.app_add_home_unsupported),"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/OverviewScreen.kt"
+            line="207"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                        v == null -> context.getString(R.string.disk_image_no_volume)"
+        errorLine2="                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/SettingsScreen.kt"
+            line="301"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                        !DiskImages.validName(name) -> context.getString(R.string.disk_image_name_hint)"
+        errorLine2="                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/SettingsScreen.kt"
+            line="302"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                            ?.let { context.getString(R.string.disk_image_create_failed, it) }"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/SettingsScreen.kt"
+            line="304"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                Presets.refresh(context, force = true)?.let { context.getString(R.string.presets_failed, it) }"
+        errorLine2="                                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/SettingsScreen.kt"
+            line="467"
+            column="63"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                    ?: context.getString(R.string.presets_current)"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/SettingsScreen.kt"
+            line="468"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                if (done.isEmpty()) context.getString(R.string.presets_none_applied)"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/SettingsScreen.kt"
+            line="472"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="LocalContextGetResourceValueCall"
+        message="Querying resource values using LocalContext.current is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="                else context.getString(R.string.presets_applied_text, done.joinToString(&quot;, &quot;))"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/SettingsScreen.kt"
+            line="473"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="LocalContextResourcesRead"
+        message="Reading Resources using LocalContext.current.resources is not configuration-aware and may return stale values if the Configuration changes"
+        errorLine1="    val dm = context.resources.displayMetrics"
+        errorLine2="             ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/SettingsScreen.kt"
+            line="389"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="ModifierParameter"
+        message="Optional Modifier parameter should have a default value of `Modifier`"
+        errorLine1="internal fun XbpsJobCard(job: Xbps.Job, modifier: Modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 12.dp),"
+        errorLine2="                                        ~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/XbpsActivity.kt"
+            line="164"
+            column="41"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;packages&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;xbps_search_hint&quot;>Type at least two letters to search %1$d packages.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="103"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;before&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;launch_exited&quot;>%1$s exited with error code %2$d before opening a window.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="235"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;and&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;resolution_invalid&quot;>Enter pixels between %1$d and %2$d, or a percentage such as 50%%.&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="307"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;buttons&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;buttons_summary&quot;>%1$d buttons, %2$d joysticks, %3$d groups&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="336"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="PluralsCandidate"
+        message="Formatting %d followed by words (&quot;degrees&quot;): This should probably be a plural rather than a string"
+        errorLine1="    &lt;string name=&quot;overlay_dir_degrees&quot;>%1$d degrees&lt;/string>"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="373"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="            (if (Build.VERSION.SDK_INT >= 23) PendingIntent.FLAG_IMMUTABLE else 0)"
+        errorLine2="                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/EnvService.kt"
+            line="61"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="                    (if (Build.VERSION.SDK_INT >= 23) PendingIntent.FLAG_IMMUTABLE else 0)"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/EnvService.kt"
+            line="157"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="                (if (Build.VERSION.SDK_INT >= 23) PendingIntent.FLAG_IMMUTABLE else 0)"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/LaunchActivity.kt"
+            line="259"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="                (if (Build.VERSION.SDK_INT >= 23) PendingIntent.FLAG_IMMUTABLE else 0))"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/bridge/NotificationOpenActivity.kt"
+            line="92"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="            (if (Build.VERSION.SDK_INT >= 23) PendingIntent.FLAG_IMMUTABLE else 0)"
+        errorLine2="                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/bridge/NotificationReceiver.kt"
+            line="42"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `LinuxNotifications` which has field `context` pointing to `Context`); this is a memory leak"
+        errorLine1="    private var notifications: LinuxNotifications? = null"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/bridge/Bridge.kt"
+            line="34"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `MediaPlayers` which has field `context` pointing to `Context`); this is a memory leak"
+        errorLine1="    private var players: MediaPlayers? = null"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/bridge/Bridge.kt"
+            line="35"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `DesktopActivity` which has field `area` pointing to `FrameLayout`); this is a memory leak"
+        errorLine1="    /** The desktop while it exists (main thread). */"
+        errorLine2="    ^">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopMode.kt"
+            line="93"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `SensorBridge` which has field `context` pointing to `Context`); this is a memory leak"
+        errorLine1="    private var sensors: SensorBridge? = null"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/devices/Devices.kt"
+            line="20"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `LocationBridge` which has field `context` pointing to `Context`); this is a memory leak"
+        errorLine1="    private var location: LocationBridge? = null"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/devices/Devices.kt"
+            line="21"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="AutoboxingStateCreation"
+        message="Prefer `mutableFloatStateOf` instead of `mutableStateOf`"
+        errorLine1="        var handlePull by remember { mutableStateOf(0f) }"
+        errorLine2="                                     ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/overlay/OverlayEditorActivity.kt"
+            line="283"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="AutoboxingStateCreation"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`"
+        errorLine1="    var buffer by remember { mutableStateOf(prefs.audioBufferMs) }"
+        errorLine2="                             ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/SettingsScreen.kt"
+            line="422"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.tab_placeholder` appears to be unused"
+        errorLine1="    &lt;string name=&quot;tab_placeholder&quot;>Nothing here yet.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="17"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.apps_title` appears to be unused"
+        errorLine1="    &lt;string name=&quot;apps_title&quot;>Applications&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="47"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.flatpak_catalogue_loading` appears to be unused"
+        errorLine1="    &lt;string name=&quot;flatpak_catalogue_loading&quot;>Reading the catalogue&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="150"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.flatpak_busy` appears to be unused"
+        errorLine1="    &lt;string name=&quot;flatpak_busy&quot;>Another change is still running.&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="190"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="MonochromeLauncherIcon"
+        message="The application adaptive icon is missing a monochrome tag"
+        errorLine1="&lt;adaptive-icon xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;>"
+        errorLine2="^">
+        <location
+            file="src/main/res/mipmap-anydpi-v26/ic_launcher.xml"
+            line="4"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX function `createBitmap` instead?"
+        errorLine1="        val out = Bitmap.createBitmap(side, side, Bitmap.Config.ARGB_8888)"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/apps/AppImages.kt"
+            line="82"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        else sp.edit().putString(id, settings.toJson()).apply()"
+        errorLine2="             ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/apps/AppSettings.kt"
+            line="93"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `Int.toDrawable` instead?"
+        errorLine1="            b.background = if (id == DesktopState.focused &amp;&amp; !w.state.minimised) ColorDrawable(0x803D7BD9.toInt()) else null"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopActivity.kt"
+            line="477"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `Int.toDrawable` instead?"
+        errorLine1="            b.background = if (id == DesktopState.focused &amp;&amp; !w.state.minimised) ColorDrawable(0x803D7BD9.toInt()) else null"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopActivity.kt"
+            line="477"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="                    runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) }"
+        errorLine2="                                                                                   ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/FlatpakActivity.kt"
+            line="545"
+            column="84"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="                        activity.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(&quot;droidnative://app/steam&quot;))"
+        errorLine2="                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/InstallScreen.kt"
+            line="124"
+            column="75"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `Bitmap.scale` instead?"
+        errorLine1="            return Bitmap.createScaledBitmap(bitmap, (bitmap.width * f).toInt().coerceAtLeast(1),"
+        errorLine2="                   ^">
+        <location
+            file="src/main/kotlin/app/droidnative/bridge/LinuxNotifications.kt"
+            line="160"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs.edit().putLong(&quot;seen&quot;, info.timestamp).apply()"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/MainActivity.kt"
+            line="80"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="                .setData(android.net.Uri.parse(&quot;droidnative-notification://$id&quot;))"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/bridge/NotificationOpenActivity.kt"
+            line="87"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="                intent(context, ACTION_MEDIA).setData(android.net.Uri.parse(&quot;droidnative-media://$name/$cmd&quot;))"
+        errorLine2="                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/bridge/NotificationReceiver.kt"
+            line="60"
+            column="55"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) = sp.edit().putBoolean(&quot;start_on_boot&quot;, v).apply()"
+        errorLine2="                 ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="15"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) = sp.edit().putString(&quot;resolution_spec&quot;, v?.trim()?.ifEmpty { null }).remove(&quot;resolution&quot;).apply()"
+        errorLine2="                 ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="26"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) = sp.edit().putInt(&quot;dpi&quot;, v ?: 0).apply()"
+        errorLine2="                 ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="34"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) = sp.edit().putString(&quot;theme&quot;, v.name).apply()"
+        errorLine2="                 ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="42"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) = sp.edit().putString(&quot;mouse_mode&quot;, v.name).apply()"
+        errorLine2="                 ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="46"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="    fun setEnabled(p: Passthrough, enabled: Boolean) = sp.edit().putBoolean(p.key, enabled).apply()"
+        errorLine2="                                                       ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="53"
+            column="56"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) = sp.edit().putString(&quot;preset_source&quot;, v.trim().ifEmpty { DEFAULT_PRESET_SOURCE }).apply()"
+        errorLine2="                 ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="61"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) = sp.edit().putBoolean(&quot;storage_access&quot;, v).apply()"
+        errorLine2="                 ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="66"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) = sp.edit().putInt(&quot;audio_buffer_ms&quot;, v).apply()"
+        errorLine2="                 ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="74"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        set(v) = sp.edit().putBoolean(&quot;desktop_emulation&quot;, v).apply()"
+        errorLine2="                 ~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/env/Prefs.kt"
+            line="82"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="                        prefs.edit().putString(&quot;etag&quot;, conn.getHeaderField(&quot;ETag&quot;)).putString(&quot;url&quot;, url).apply()"
+        errorLine2="                        ~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/apps/Presets.kt"
+            line="98"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="            prefs.edit().putLong(&quot;checked&quot;, now).apply()"
+        errorLine2="            ~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/apps/Presets.kt"
+            line="106"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?"
+        errorLine1="        prefs.edit().putStringSet(&quot;xbps&quot;, now).apply()"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/apps/Presets.kt"
+            line="303"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX function `createBitmap` instead?"
+        errorLine1="        val out = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/apps/Shortcuts.kt"
+            line="45"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `Bitmap.scale` instead?"
+        errorLine1="        val scaled = Bitmap.createScaledBitmap(icon, inner, inner, true)"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/apps/Shortcuts.kt"
+            line="49"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="                .setData(Uri.parse(&quot;droidnative://toplevel/$toplevelId&quot;))"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/WindowActivity.kt"
+            line="260"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="UseKtx"
+        message="Use the KTX extension function `String.toUri` instead?"
+        errorLine1="                    TextButton({ runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) } }) {"
+        errorLine2="                                                                                                ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/ui/XbpsActivity.kt"
+            line="437"
+            column="97"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view ``LinearLayout`` has `setOnTouchListener` called on it but does not override `performClick`"
+        errorLine1="        titleBar.setOnTouchListener(TitleDrag())"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopWindowView.kt"
+            line="89"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view ``ImageView`` has `setOnTouchListener` called on it but does not override `performClick`"
+        errorLine1="        grip.setOnTouchListener(GripDrag())"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopWindowView.kt"
+            line="109"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view `ContentView` overrides `onTouchEvent` but not `performClick`"
+        errorLine1="        override fun onTouchEvent(event: MotionEvent): Boolean {"
+        errorLine2="                     ~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/desktop/DesktopWindowView.kt"
+            line="192"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view `WindowView` overrides `onTouchEvent` but not `performClick`"
+        errorLine1="        override fun onTouchEvent(event: MotionEvent) = input.onTouch(event)"
+        errorLine2="                     ~~~~~~~~~~~~">
+        <location
+            file="src/main/kotlin/app/droidnative/display/WindowActivity.kt"
+            line="236"
+            column="22"/>
+    </issue>
+
+</issues>

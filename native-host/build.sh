@@ -15,7 +15,7 @@ CACHE="$ROOT/.cache"
 OUT="$ROOT/app/src/main/jniLibs"
 JOBS="$(nproc)"
 
-NDK_VERSION="29.0.14206865"
+NDK_VERSION="27.0.12077973"
 API=24
 
 # Pinned sources
@@ -210,6 +210,12 @@ write_cross_file() {
     esac
     cat > "$prefix/pkg-config" <<PKG
 #!/bin/sh
+# pkg-config --static is required for real module lookups (so private
+# libraries are included), but it makes the --version/--help queries meson
+# uses to detect the tool exit with an error.  Forward those unchanged.
+case " \$* " in
+*" --version "*|*" --help "*|*" -V "*) exec pkg-config "\$@" ;;
+esac
 PKG_CONFIG_DIR= PKG_CONFIG_LIBDIR="$prefix/lib/pkgconfig" exec pkg-config --static "\$@"
 PKG
     chmod +x "$prefix/pkg-config"
